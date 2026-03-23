@@ -1,0 +1,515 @@
+!nodal coordinate, topology, cross sectional area, prestress for ANSYS APDL
+
+finish
+/clear 
+/filename,tower  
+/title,the analysis of tower  
+!Unit:m，N，Pa，s
+
+/prep7
+!specify element type 
+ et,1,link180 
+ 
+!specify Youngs modulus 
+ es=75998509224.175415039062500 
+ eg=206043956043.956024169921875 
+
+!specify string material property 
+ mp,ex,1,es	!Youngs modulus 
+ mp,prxy,1,0.3	!Poisson ratio
+ mp,dens,1,7870	!Material density
+mp,alpx,1,6.5e-6	!coefficient of linear expansion
+
+!specify string material property 
+ mp,ex,2,eg	!Youngs modulus 
+ mp,prxy,2,0.3	!Poisson ratio
+ mp,dens,2,7870	!Material density
+mp,alpx,2,6.5e-6	!coefficient of linear expansion
+
+K,1,0.000000000000000,2.771638597533860,1.148050297095269  !nodal coordinate
+K,2,0.000000000000000,-1.148050297095269,2.771638597533860  !nodal coordinate
+K,3,0.000000000000000,-2.771638597533860,-1.148050297095269  !nodal coordinate
+K,4,0.000000000000000,1.148050297095270,-2.771638597533860  !nodal coordinate
+K,5,4.500000000000000,1.148050297095270,2.771638597533860  !nodal coordinate
+K,6,4.500000000000000,-2.771638597533860,1.148050297095270  !nodal coordinate
+K,7,4.500000000000000,-1.148050297095271,-2.771638597533860  !nodal coordinate
+K,8,4.500000000000000,2.771638597533860,-1.148050297095269  !nodal coordinate
+K,9,9.000000000000000,2.771638597533860,1.148050297095269  !nodal coordinate
+K,10,9.000000000000000,-1.148050297095269,2.771638597533860  !nodal coordinate
+K,11,9.000000000000000,-2.771638597533860,-1.148050297095269  !nodal coordinate
+K,12,9.000000000000000,1.148050297095270,-2.771638597533860  !nodal coordinate
+K,13,13.500000000000000,1.148050297095270,2.771638597533860  !nodal coordinate
+K,14,13.500000000000000,-2.771638597533860,1.148050297095270  !nodal coordinate
+K,15,13.500000000000000,-1.148050297095271,-2.771638597533860  !nodal coordinate
+K,16,13.500000000000000,2.771638597533860,-1.148050297095269  !nodal coordinate
+K,17,18.000000000000000,2.771638597533860,1.148050297095269  !nodal coordinate
+K,18,18.000000000000000,-1.148050297095269,2.771638597533860  !nodal coordinate
+K,19,18.000000000000000,-2.771638597533860,-1.148050297095269  !nodal coordinate
+K,20,18.000000000000000,1.148050297095270,-2.771638597533860  !nodal coordinate
+K,21,22.500000000000000,1.148050297095270,2.771638597533860  !nodal coordinate
+K,22,22.500000000000000,-2.771638597533860,1.148050297095270  !nodal coordinate
+K,23,22.500000000000000,-1.148050297095271,-2.771638597533860  !nodal coordinate
+K,24,22.500000000000000,2.771638597533860,-1.148050297095269  !nodal coordinate
+K,25,27.000000000000000,2.771638597533860,1.148050297095269  !nodal coordinate
+K,26,27.000000000000000,-1.148050297095269,2.771638597533860  !nodal coordinate
+K,27,27.000000000000000,-2.771638597533860,-1.148050297095269  !nodal coordinate
+K,28,27.000000000000000,1.148050297095270,-2.771638597533860  !nodal coordinate
+K,29,-4.500000000000000,-7.271638597533860,-1.148050297095269  !nodal coordinate
+K,30,-4.500000000000000,7.271638597533860,-1.148050297095269  !nodal coordinate
+K,31,31.500000000000000,-7.271638597533860,-1.148050297095269  !nodal coordinate
+K,32,31.500000000000000,7.271638597533860,-1.148050297095269  !nodal coordinate
+
+L,   1,   6  !line
+L,   2,   7  !line
+L,   3,   8  !line
+L,   4,   5  !line
+L,   6,   9  !line
+L,   7,  10  !line
+L,   8,  11  !line
+L,   5,  12  !line
+L,   9,  14  !line
+L,  10,  15  !line
+L,  11,  16  !line
+L,  12,  13  !line
+L,  14,  17  !line
+L,  15,  18  !line
+L,  16,  19  !line
+L,  13,  20  !line
+L,  17,  22  !line
+L,  18,  23  !line
+L,  19,  24  !line
+L,  20,  21  !line
+L,  22,  25  !line
+L,  23,  26  !line
+L,  24,  27  !line
+L,  21,  28  !line
+L,   1,   2  !line
+L,   2,   3  !line
+L,   3,   4  !line
+L,   1,   4  !line
+L,   5,   6  !line
+L,   6,   7  !line
+L,   7,   8  !line
+L,   5,   8  !line
+L,   9,  10  !line
+L,  10,  11  !line
+L,  11,  12  !line
+L,   9,  12  !line
+L,  13,  14  !line
+L,  14,  15  !line
+L,  15,  16  !line
+L,  13,  16  !line
+L,  17,  18  !line
+L,  18,  19  !line
+L,  19,  20  !line
+L,  17,  20  !line
+L,  21,  22  !line
+L,  22,  23  !line
+L,  23,  24  !line
+L,  21,  24  !line
+L,  25,  26  !line
+L,  26,  27  !line
+L,  27,  28  !line
+L,  25,  28  !line
+L,   1,   5  !line
+L,   2,   6  !line
+L,   3,   7  !line
+L,   4,   8  !line
+L,   5,   9  !line
+L,   6,  10  !line
+L,   7,  11  !line
+L,   8,  12  !line
+L,   9,  13  !line
+L,  10,  14  !line
+L,  11,  15  !line
+L,  12,  16  !line
+L,  13,  17  !line
+L,  14,  18  !line
+L,  15,  19  !line
+L,  16,  20  !line
+L,  17,  21  !line
+L,  18,  22  !line
+L,  19,  23  !line
+L,  20,  24  !line
+L,  21,  25  !line
+L,  22,  26  !line
+L,  23,  27  !line
+L,  24,  28  !line
+L,   2,  29  !line
+L,   1,  30  !line
+L,  26,  31  !line
+L,  25,  32  !line
+
+*dim,area,,80
+area(1)=1.644601e-02 !cross sectional area
+area(2)=2.500000e-03 !cross sectional area
+area(3)=8.585513e-04 !cross sectional area
+area(4)=7.228913e-04 !cross sectional area
+area(5)=5.000000e-03 !cross sectional area
+
+sectype,1,link  !specify section type
+secdata,area(1)   !specify section data
+seccontrol,,0       !only in tension(1) both tension and compression(0) 
+sectype,2,link  !specify section type
+secdata,area(2)   !specify section data
+seccontrol,,1       !only in tension(1) both tension and compression(0) 
+sectype,3,link  !specify section type
+secdata,area(3)   !specify section data
+seccontrol,,1       !only in tension(1) both tension and compression(0) 
+sectype,4,link  !specify section type
+secdata,area(4)   !specify section data
+seccontrol,,1       !only in tension(1) both tension and compression(0) 
+sectype,5,link  !specify section type
+secdata,area(5)   !specify section data
+seccontrol,,1       !only in tension(1) both tension and compression(0) 
+
+!define element type
+lsel,s,,,1  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,2  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,3  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,4  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,5  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,6  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,7  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,8  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,9  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,10  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,11  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,12  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,13  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,14  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,15  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,16  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,17  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,18  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,19  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,20  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,21  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,22  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,23  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,24  !select element
+latt,2,,1,,,,1  !specify section area
+lsel,s,,,25  !select element
+latt,1,,1,,,,2  !specify section area
+lsel,s,,,26  !select element
+latt,1,,1,,,,2  !specify section area
+lsel,s,,,27  !select element
+latt,1,,1,,,,2  !specify section area
+lsel,s,,,28  !select element
+latt,1,,1,,,,2  !specify section area
+lsel,s,,,29  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,30  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,31  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,32  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,33  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,34  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,35  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,36  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,37  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,38  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,39  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,40  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,41  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,42  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,43  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,44  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,45  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,46  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,47  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,48  !select element
+latt,1,,1,,,,3  !specify section area
+lsel,s,,,49  !select element
+latt,1,,1,,,,2  !specify section area
+lsel,s,,,50  !select element
+latt,1,,1,,,,2  !specify section area
+lsel,s,,,51  !select element
+latt,1,,1,,,,2  !specify section area
+lsel,s,,,52  !select element
+latt,1,,1,,,,2  !specify section area
+lsel,s,,,53  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,54  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,55  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,56  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,57  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,58  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,59  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,60  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,61  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,62  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,63  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,64  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,65  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,66  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,67  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,68  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,69  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,70  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,71  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,72  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,73  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,74  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,75  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,76  !select element
+latt,1,,1,,,,4  !specify section area
+lsel,s,,,77  !select element
+latt,1,,1,,,,5  !specify section area
+lsel,s,,,78  !select element
+latt,1,,1,,,,5  !specify section area
+lsel,s,,,79  !select element
+latt,1,,1,,,,5  !specify section area
+lsel,s,,,80  !select element
+latt,1,,1,,,,5  !specify section area
+
+*dim,prestress,,80
+ prestress(1)=-3040251.226412  !prestress
+ prestress(2)=-3040251.226412  !prestress
+ prestress(3)=-3040251.226412  !prestress
+ prestress(4)=-3040251.226412  !prestress
+ prestress(5)=-3040251.226412  !prestress
+ prestress(6)=-3040251.226412  !prestress
+ prestress(7)=-3040251.226412  !prestress
+ prestress(8)=-3040251.226412  !prestress
+ prestress(9)=-3040251.226412  !prestress
+ prestress(10)=-3040251.226412  !prestress
+ prestress(11)=-3040251.226412  !prestress
+ prestress(12)=-3040251.226412  !prestress
+ prestress(13)=-3040251.226412  !prestress
+ prestress(14)=-3040251.226412  !prestress
+ prestress(15)=-3040251.226412  !prestress
+ prestress(16)=-3040251.226412  !prestress
+ prestress(17)=-3040251.226412  !prestress
+ prestress(18)=-3040251.226412  !prestress
+ prestress(19)=-3040251.226412  !prestress
+ prestress(20)=-3040251.226412  !prestress
+ prestress(21)=-3040251.226412  !prestress
+ prestress(22)=-3040251.226412  !prestress
+ prestress(23)=-3040251.226412  !prestress
+ prestress(24)=-3040251.226412  !prestress
+ prestress(25)=8403499.641747  !prestress
+ prestress(26)=8403499.641747  !prestress
+ prestress(27)=8403499.641747  !prestress
+ prestress(28)=8403499.641747  !prestress
+ prestress(29)=48940000.000000  !prestress
+ prestress(30)=48940000.000000  !prestress
+ prestress(31)=48940000.000000  !prestress
+ prestress(32)=48940000.000000  !prestress
+ prestress(33)=48940000.000000  !prestress
+ prestress(34)=48940000.000000  !prestress
+ prestress(35)=48940000.000000  !prestress
+ prestress(36)=48940000.000000  !prestress
+ prestress(37)=48940000.000000  !prestress
+ prestress(38)=48940000.000000  !prestress
+ prestress(39)=48940000.000000  !prestress
+ prestress(40)=48940000.000000  !prestress
+ prestress(41)=48940000.000000  !prestress
+ prestress(42)=48940000.000000  !prestress
+ prestress(43)=48940000.000000  !prestress
+ prestress(44)=48940000.000000  !prestress
+ prestress(45)=48940000.000000  !prestress
+ prestress(46)=48940000.000000  !prestress
+ prestress(47)=48940000.000000  !prestress
+ prestress(48)=48940000.000000  !prestress
+ prestress(49)=8403499.641747  !prestress
+ prestress(50)=8403499.641747  !prestress
+ prestress(51)=8403499.641747  !prestress
+ prestress(52)=8403499.641747  !prestress
+ prestress(53)=48940000.000000  !prestress
+ prestress(54)=48940000.000000  !prestress
+ prestress(55)=48940000.000000  !prestress
+ prestress(56)=48940000.000000  !prestress
+ prestress(57)=48940000.000000  !prestress
+ prestress(58)=48940000.000000  !prestress
+ prestress(59)=48940000.000000  !prestress
+ prestress(60)=48940000.000000  !prestress
+ prestress(61)=48940000.000000  !prestress
+ prestress(62)=48940000.000000  !prestress
+ prestress(63)=48940000.000000  !prestress
+ prestress(64)=48940000.000000  !prestress
+ prestress(65)=48940000.000000  !prestress
+ prestress(66)=48940000.000000  !prestress
+ prestress(67)=48940000.000000  !prestress
+ prestress(68)=48940000.000000  !prestress
+ prestress(69)=48940000.000000  !prestress
+ prestress(70)=48940000.000000  !prestress
+ prestress(71)=48940000.000000  !prestress
+ prestress(72)=48940000.000000  !prestress
+ prestress(73)=48940000.000000  !prestress
+ prestress(74)=48940000.000000  !prestress
+ prestress(75)=48940000.000000  !prestress
+ prestress(76)=48940000.000000  !prestress
+ prestress(77)=0.000000  !prestress
+ prestress(78)=0.000000  !prestress
+ prestress(79)=0.000000  !prestress
+ prestress(80)=0.000000  !prestress
+
+!line mesh 
+ LSEL,ALL 
+ LESIZE,ALL,,,1
+LMESH,ALL
+finish
+
+!First solve for self-equilibrium）
+/SOLU
+ANTYPE,0 
+NLGEO!consider large deformation 
+SSTIF,ON	!prestress stiffness  
+NSUBST,100	!Substep 
+AUTOTS,ON	!Automatic time stepping 
+  OUTRES,ALL,ALL 	!Output result 
+
+DK,3,UX
+DK,3,UY
+DK,3,UZ
+DK,4,UX
+DK,4,UY
+DK,4,UZ
+DK,27,UX
+DK,27,UY
+DK,27,UZ
+DK,28,UX
+DK,28,UY
+DK,28,UZ
+DK,29,UX
+DK,29,UY
+DK,29,UZ
+DK,30,UX
+DK,30,UY
+DK,30,UZ
+DK,31,UX
+DK,31,UY
+DK,31,UZ
+DK,32,UX
+DK,32,UY
+DK,32,UZ
+
+*DO,J,1,80	!Prestress in initial state
+	INISTATE,DEFINE,J,,,,PRESTRESS(J)
+*ENDDO
+
+ALLSEL,ALL
+SOLVE
+FINISH
+
+!Post analysis
+/POST1
+ETABLE,MSTRESS,LS,1
+*DO,J,1,80
+    *GET,PRESTRESS(J),ELEM,J,ETAB,MSTRESS
+*ENDDO
+
+!Second solve for external force
+/SOLU
+ANTYPE,0 
+NLGEOM,ON!consider large deformation 
+SSTIF,ON	!prestress stiffness 
+NSUBST,100	!Automatic time stepping 
+AUTOTS,ON	!Automatic time stepping 
+OUTRES,ALL,ALL 	!Output result 
+
+FK,1,FZ,-30000.000000
+FK,2,FZ,-30000.000000
+FK,3,FZ,-30000.000000
+FK,4,FZ,-30000.000000
+FK,5,FZ,-30000.000000
+FK,6,FZ,-30000.000000
+FK,7,FZ,-30000.000000
+FK,8,FZ,-30000.000000
+FK,9,FZ,-30000.000000
+FK,10,FZ,-30000.000000
+FK,11,FZ,-30000.000000
+FK,12,FZ,-30000.000000
+FK,13,FZ,-30000.000000
+FK,14,FZ,-30000.000000
+FK,15,FZ,-30000.000000
+FK,16,FZ,-30000.000000
+FK,17,FZ,-30000.000000
+FK,18,FZ,-30000.000000
+FK,19,FZ,-30000.000000
+FK,20,FZ,-30000.000000
+FK,21,FZ,-30000.000000
+FK,22,FZ,-30000.000000
+FK,23,FZ,-30000.000000
+FK,24,FZ,-30000.000000
+FK,25,FZ,-30000.000000
+FK,26,FZ,-30000.000000
+FK,27,FZ,-30000.000000
+FK,28,FZ,-30000.000000
+*DO,J,1,80	!Prestress in initial state
+	INISTATE,DEFINE,J,,,,PRESTRESS(J)
+*ENDDO
+
+ALLSEL,ALL
+SOLVE
+FINISH
+
+!Post analysis
+/POST1
+PLDISP !Plot deformed configuration
+ALLSEL,ALL  !Contour plot for force
+ETABLE,MFORCE,SMISC,1
+PLLS,MFORCE,MFORCE,0.4
